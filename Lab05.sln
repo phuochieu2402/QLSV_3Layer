@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.1.11312.151 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab05.GUI", "Lab05\Lab05.GUI.csproj", "{FBF91F4D-6A5A-41FC-A3BD-B7D56818435F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab05.BUS", "Lab05.BUS\Lab05.BUS.csproj", "{53313007-D39A-4039-891A-08C19B0286AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab05.DAL", "Lab05.DAL\Lab05.DAL.csproj", "{94ECE13F-8E53-4A1F-A37E-2BAB6200C07A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FBF91F4D-6A5A-41FC-A3BD-B7D56818435F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBF91F4D-6A5A-41FC-A3BD-B7D56818435F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBF91F4D-6A5A-41FC-A3BD-B7D56818435F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBF91F4D-6A5A-41FC-A3BD-B7D56818435F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{53313007-D39A-4039-891A-08C19B0286AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53313007-D39A-4039-891A-08C19B0286AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53313007-D39A-4039-891A-08C19B0286AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53313007-D39A-4039-891A-08C19B0286AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{94ECE13F-8E53-4A1F-A37E-2BAB6200C07A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94ECE13F-8E53-4A1F-A37E-2BAB6200C07A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94ECE13F-8E53-4A1F-A37E-2BAB6200C07A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94ECE13F-8E53-4A1F-A37E-2BAB6200C07A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BEA52557-15F3-4B2D-AB82-07D6FA5E3132}
+	EndGlobalSection
+EndGlobal
